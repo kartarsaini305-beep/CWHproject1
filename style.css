@@ -1,0 +1,66 @@
+body{background-color: rgb(45, 42, 42);}
+.background{
+    background-color: rgb(198, 209, 219) ;
+    width: 400px;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 36vw;
+    margin-top: 100px;
+}
+.seconddiv{
+    background-color: white;
+    width: 300px;
+    height: 550px;
+    border-radius: 25px;
+}
+.imagebox{
+    margin-left: 10px;
+    width: 280px;
+    height: 260px;
+    margin-top: 10px;
+    background-image: url(morskie-oko-tatry.jpg);
+    background-size: cover;
+    border-radius: 25px;
+}
+.nature{
+    margin-top: 20px;
+    margin-left: 30px;
+    display: inline-block;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 3px;
+    font-size: small;
+}
+.hill{
+    margin-top: 20px;
+    margin-left: 10px;
+    display: inline-block;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 3px;
+    font-size: small;
+}
+.heading{
+    margin-left: 20px;
+    margin-top: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: larger;
+    text-transform: capitalize;
+}
+.content{
+    margin-left: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    margin-top: 20px;
+}
+.read{background-color: lightskyblue;
+display: flex;
+justify-content: center;
+align-items: center;
+width: 100px;
+height: 30px;
+border-radius: 20px;
+margin: auto auto;
+margin-top: 20px;
+}
